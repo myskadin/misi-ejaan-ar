@@ -1,0 +1,9 @@
+{
+  "name": "Misi Ejaan AR",
+  "description": "Permainan AR interaktif untuk mencari dan mengumpul huruf menggunakan kamera.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
